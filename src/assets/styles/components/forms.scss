@@ -1,0 +1,101 @@
+.input_box {
+  position: relative;
+  width: 100%;
+  margin: 10px auto;
+  max-width: 300px;
+
+  input {
+    width: 100%;
+    padding: 12px 10px;
+    border: 1px solid var(--grey);
+    background: var(--bg-dark);
+    border-radius: 3px;
+    outline: none;
+    color: var(--bg-light);
+    font-size: var(--very-small);
+    font-family: "Open Sans", sans-serif;
+    font-weight: 600;
+    transition: 0.5s;
+  }
+
+  span {
+    position: absolute;
+    left: 0;
+    padding: 12px 10px;
+    pointer-events: none;
+    font-size: var(--very-small);
+    font-family: "Open Sans", sans-serif;
+    font-weight: 600;
+    transition: 0.5s;
+  }
+
+  input:valid,
+  input:focus {
+    border: 1px solid var(--secondary-color);
+  }
+
+  input:valid ~ span,
+  input:focus ~ span {
+    opacity: 0;
+  }
+}
+
+.field_simple {
+  input:valid,
+  input:focus {
+    border: 1px solid var(--secondary-color);
+    border-radius: 6px;
+  }
+
+  input:valid ~ span,
+  input:focus ~ span {
+    opacity: 1;
+    color: var(--secondary-color);
+    transform: translateX(10px) translateY(-7px);
+    font-size: 0.6rem;
+    padding: 0 10px;
+    background: var(--bg-dark);
+    letter-spacing: 0.2em;
+  }
+}
+
+.field_border {
+  input:valid,
+  input:focus {
+    border: 1px solid var(--secondary-color);
+    border-radius: 6px;
+  }
+
+  input:valid ~ span,
+  input:focus ~ span {
+    opacity: 1;
+    color: var(--secondary-color);
+    transform: translateX(10px) translateY(-7px);
+    font-size: 0.6rem;
+    padding: 0 10px;
+    background: var(--bg-dark);
+    letter-spacing: 0.2em;
+    border-left: 1px solid var(--secondary-color);
+    border-right: 1px solid var(--secondary-color);
+  }
+}
+
+.field_bg {
+  input:valid,
+  input:focus {
+    border: 1px solid var(--secondary-color);
+    border-radius: 6px;
+  }
+
+  input:valid ~ span,
+  input:focus ~ span {
+    opacity: 1;
+    background: var(--secondary-color);
+    color: var(--bg-light);
+    transform: translateX(10px) translateY(-7px);
+    font-size: 0.6rem;
+    padding: 0 10px;
+    letter-spacing: 0.2em;
+    border-radius: 2px;
+  }
+}
